@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 where applicable.
 
+## 1.0.12 — 2026-11-28
+
+- Update the locked Symfony components to 8.1.12 for the November 25 security advisories.
+
 ## 1.0.11 — 2026-11-23
 
 - Accept WordPress table prefixes that start with a digit (for example `7x_`); the tracker no longer throws on every request and takes the site down.
