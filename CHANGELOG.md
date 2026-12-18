@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 where applicable.
 
+## 1.0.13 — 2026-12-18
+
+- Update affected Symfony components in the lock file to 8.1.15.
+
 ## 1.0.12 — 2026-11-28
 
 - Update the locked Symfony components to 8.1.12 for the November 25 security advisories.
